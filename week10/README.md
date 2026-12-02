@@ -26,6 +26,3 @@ Also replaced the deprecated `use_container_width=True` with `width='stretch'`.
 
 **Empty selection is handled** with `st.warning()` + `st.stop()` instead of empty charts
 ![Empty selection warning](screenshots/04_empty_selection_warning.png)
-
-**Deployment settings on Streamlit Community Cloud**
-![Deploy settings](screenshots/05_deploy_settings.png)
